@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css?family=Montserrat:400,800");
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Comic Sans MS;
+  font-size: 10px;
+  height: 100vh;
+  margin: -20px 0 50px;
+}
+::placeholder {
+  color: #3c8ce7;
+}
+.container {
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+  position: relative;
+  overflow: hidden;
+  width: 768px;
+  max-width: 100%;
+  min-height: 480px;
+  min-width: 370px;
+}
+
+select {
+	color: #3c8ce7;
+	 background-color: #eee;
+  border: none;
+  padding: 12px 15px;
+  margin: 8px 0;
+  width: 100%;
+  font-size: 0.8rem;
+font-family: Comic Sans MS;
+}
+select:focus {
+  outline: 1px solid #3c8ce7;
+}
+option
+{
+	  color: #3c8ce7;
+}
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.form-container {
+  display: flex;
+}
+
+.left-container {
+  flex: 1;
+  height: 480px;
+background: linear-gradient(to top, #33ccff 0%, #ccffff 100%);
+}
+
+.right-container {
+  display: flex;
+  flex: 1;
+  height: 460px;
+  background-color: #ffffff;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-container {
+  display: flex;
+  flex: 1;
+  height: 480px;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+background-image: url(../images/pwd.jpeg);
+background-repeat: no-repeat;
+  background-size: 400px 700px;
+
+}
+
+.left-container p {
+  font-size: 0.9rem;
+}
+
+.right-inner-container {
+  width: 70%;
+  height: 90%;
+  text-align: center;
+}
+
+.left-inner-container {
+  height: 30%;
+  width: 80%;
+  text-align: center;
+  line-height: 22px;
+}
+
+input, textarea {
+  background-color: #eee;
+  border: none;
+  padding: 12px 15px;
+  margin: 8px 0;
+  width: 100%;
+  font-size: 0.8rem;
+font-family: Comic Sans MS;
+}
+
+input:focus, textarea:focus {
+  outline: 1px solid #3c8ce7;
+}
+
+button {
+  border-radius: 20px;
+  border: 1px solid #3c8ce7;
+  background-color:#3c8ce7;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 12px 45px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: transform 80ms ease-in;
+  cursor: pointer;
+  
+  
+}
+
+button:hover {
+  opacity: 0.7;
+}
+
+@media only screen and (max-width: 600px) {
+  .left-container {
+    display: none;
+  }
+
+  .lg-view {
+    display: none;
+  }
+}
+@media only screen and (min-width: 600px) {
+  .sm-view {
+    display: none;
+  }
+}
+form p {
+  text-align: left;
+}
+
+button.ghost {
+	background-color: transparent;
+	border-color: #FFFFFF;

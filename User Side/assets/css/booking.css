@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 50%;
+  padding: 15px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media screen and (max-width:600px) {
+  .column {
+    width: 300%;
+  }
+}
+ 
+ input[type=text],input[type=number],input[type=email]  {
+
+ 	border-bottom: 2px solid  #3c8ce7;
+	padding: 12px 15px;
+	margin: 20px 10px;
+	width: 100%;
+	outline: none;
+
+}
+
+	
+input[type=date]{
+	
+ 	border: 2px solid  #3c8ce7;
+	padding: 12px 15px;
+	margin: 20px 10px;
+	width: 35%;
+	outline: none;
+
+}
+input[type=time]
+{
+	
+ 	border: 2px solid  #3c8ce7;
+	padding: 12px 15px;
+	margin: 20px 10px;
+	width: 20%;
+	outline: none;
+
+}
+
+.vertical {
+            border-left: 1px solid #3c8ce7;
+            height: 900px;
+            position:absolute;
+            left: 50%;
+        }
+		h5
+		{
+			color:#3c8ce7;
+		}
+		
+button {
+
+	border-radius: 20px;
+	border: 1px solid  #3c8ce7;
+	background-color: #3c8ce7;
+	color: #FFFFFF;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 12px 45px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	transition: transform 80ms ease-in;
+	
+}
+
+button:active {
+	transform: scale(0.95);
+}
+
+button:focus {
+	outline: none;
+color:black;
+}
+
+button.ghost {
+	background-color: transparent;
+	border-color: #FFFFFF;
+}
+.value{
+    text-align:left;
+}
